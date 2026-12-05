@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kishore K — Deep Tech &amp; AI Systems Architect</title>
+  <meta name="description" content="Kishore K — AI Systems & Full-Stack Architect (7+ years). Designing deterministic agentic AI, multi-tenant RAG, real-time distributed platforms, and edge-to-cloud products." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Kishore K</span>
+        <span class="brand-sub mono">SYSTEMS &amp; AI ARCHITECTURE</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#arc">Arc</a>
+        <a href="#work">Systems</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Interactive 3D Systems Stage -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row mono">
+            <span class="status-pill"><span class="status-dot"></span> SELECT ADVISORY &amp; BUILDS</span>
+            <span class="meta-text">7+ YRS SHIPPING · BENGALURU</span>
+          </div>
+
+          <h1>I architect AI and software systems that survive contact with production.</h1>
+
+          <p class="lead">
+            Over seven years—moving from mobile engineering and real-time distributed backends to edge computer vision, custom hardware integration, and multi-tenant agentic AI—I design and ship full-lifecycle systems where reliability, latency, and clean ownership actually hold.
+          </p>
+
+          <div class="hero-actions">
+            <a href="mailto:kishorek1127@gmail.com?subject=Architecture%20%2F%20System%20Build%20Inquiry" class="btn btn-dark">Email kishorek1127@gmail.com</a>
+            <button type="button" id="copy-email-btn" class="btn btn-light">Copy Email</button>
+          </div>
+
+          <div class="quick-links mono">
+            <a href="https://github.com/kishore2797" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <span>/</span>
+            <a href="https://www.linkedin.com/in/kishore-k-a19072199/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <span>/</span>
+            <a href="https://www.freelancer.in/u/Kishore421" target="_blank" rel="noopener noreferrer">Freelancer ↗</a>
+          </div>
+        </div>
+
+        <!-- Custom Light-Theme 3D Interactive Systems Core -->
+        <div class="studio-stage">
+          <div class="studio-topbar mono">
+            <span>INTERACTIVE 3D SYSTEMS CORE</span>
+            <span id="telemetry-readout">YAW 037° · PITCH -21°</span>
+          </div>
+
+          <div class="canvas-shell">
+            <canvas id="arch-canvas" aria-label="Interactive 3D four-layer systems architecture core"></canvas>
+            <div class="canvas-hint mono">DRAG TO ORBIT · CLICK LAYER TO ISOLATE</div>
+          </div>
+
+          <div class="studio-controls">
+            <div class="layer-pills" role="group" aria-label="Isolate architecture layer">
+              <button type="button" class="layer-btn active" data-layer="all">All Layers</button>
+              <button type="button" class="layer-btn" data-layer="4">04 AI</button>
+              <button type="button" class="layer-btn" data-layer="3">03 Distributed</button>
+              <button type="button" class="layer-btn" data-layer="2">02 Clients</button>
+              <button type="button" class="layer-btn" data-layer="1">01 Edge/Silicon</button>
+            </div>
+            <div class="view-actions">
+              <button type="button" id="toggle-explode-btn" class="ctrl-btn">Explode Stack</button>
+              <button type="button" id="reset-cam-btn" class="ctrl-btn">Reset</button>
+            </div>
+          </div>
+
+          <div class="layer-readout" id="layer-readout">
+            <div class="readout-head">
+              <span class="mono readout-code" id="readout-code">01–04</span>
+              <strong id="readout-title">Full-Stack to Silicon Architecture</strong>
+            </div>
+            <p id="readout-summary">Four integrated engineering layers—from edge vision, hardware, and GPU compute up through distributed real-time backends, mobile/web clients, and deterministic agentic AI.</p>
+            <div class="tag-row" id="readout-tags"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proof Strip -->
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <span class="mono metric-label">PROGRESSION</span>
+            <strong>7+ Years</strong>
+            <p>Mobile → Distributed Real-Time → Edge AI &amp; Systems Architecture</p>
+          </div>
+          <div class="metric-cell">
+            <span class="mono metric-label">SURFACE AREA</span>
+            <strong>Silicon → LLM</strong>
+            <p>End-to-end ownership from embedded/edge streams to cloud UI</p>
+          </div>
+          <div class="metric-cell">
+            <span class="mono metric-label">SHIPPED CODEBASE</span>
+            <strong>200+ Repos</strong>
+            <p>Production RAG, MCP tools, mobile apps, real-time backends &amp; vertical AI</p>
+          </div>
+          <div class="metric-cell">
+            <span class="mono metric-label">OPERATING MODEL</span>
+            <strong>First Principles</strong>
+            <p>Deterministic orchestration, measurable reliability, zero black-box bloat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Philosophy -->
+    <section id="philosophy" class="section border-top">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow mono">01 // ENGINEERING PHILOSOPHY</span>
+          <h2>The bottleneck in AI is no longer model capability—it is systems engineering.</h2>
+        </div>
+        <div class="prose-two">
+          <p>
+            Anyone can wire a prompt to an API in an afternoon. What breaks in production is everything around the model: naive chunking that destroys document structure, unpartitioned vector stores that leak tenant context, runaway agent loops without JSON-schema gates, and backends that collapse under concurrent real-time load.
+          </p>
+          <p>
+            I don’t treat code as art—I treat it as architectural leverage. Because I have built across mobile runtimes, WebRTC/WebSocket infrastructure, edge computer vision, and custom hardware interfaces, I design AI workflows that sit cleanly inside real operational constraints and stay predictable long after launch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Arc (Employer-Free, Confidential) -->
+    <section id="arc" class="section border-top">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow mono">02 // ENGINEERING ARC (2019 — PRESENT)</span>
+          <h2>Seven years moving progressively deeper down the stack.</h2>
+        </div>
+
+        <div class="arc-table">
+          <div class="arc-row">
+            <div class="arc-year mono">2025 — PRESENT</div>
+            <div class="arc-body">
+              <h3>Deep Tech &amp; AI Systems Architecture</h3>
+              <p>Defining end-to-end AI strategy and distributed architectures across mobile, cloud, and edge compute—building multi-tenant RAG platforms, MCP tool registries, deterministic agent workflows, and GPU-scheduled inference stacks.</p>
+            </div>
+          </div>
+          <div class="arc-row">
+            <div class="arc-year mono">2024 — 2025</div>
+            <div class="arc-body">
+              <h3>Edge AI, Computer Vision &amp; Industrial Telemetry</h3>
+              <p>Engineered real-time multi-camera computer vision tracking pipelines, low-latency edge-to-cloud synchronization, industrial protocol bridges, normalized digital-twin state models, and custom hardware/PCB prototypes.</p>
+            </div>
+          </div>
+          <div class="arc-row">
+            <div class="arc-year mono">2023 — 2024</div>
+            <div class="arc-body">
+              <h3>Senior Full-Stack &amp; Real-Time Distributed Systems</h3>
+              <p>Owned backend system architecture—Node.js, Express, FastAPI, PostgreSQL/MongoDB modeling, WebRTC P2P media signaling, bidirectional WebSocket infrastructure, fine-grained RBAC, and Dockerized production operations.</p>
+            </div>
+          </div>
+          <div class="arc-row">
+            <div class="arc-year mono">2021 — 2023</div>
+            <div class="arc-body">
+              <h3>Mobile Systems Architecture &amp; Cross-Platform Delivery</h3>
+              <p>Led mobile application architecture, crash reduction, secure token/auth flows, deep linking, and CI/CD release pipelines across React Native (Expo), Flutter/Dart, and native Android (Kotlin/Java) while mentoring engineers.</p>
+            </div>
+          </div>
+          <div class="arc-row">
+            <div class="arc-year mono">2019 — 2021</div>
+            <div class="arc-body">
+              <h3>Independent Full-Stack &amp; Mobile Engineering</h3>
+              <p>Built and deployed end-to-end web and Android applications from scratch for startups and small businesses—covering REST APIs, database modeling, role permissions, cloud deployment, and long-term maintenance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Systems & Case Studies -->
+    <section id="work" class="section border-top">
+      <div class="container narrow">
+        <div class="section-head row-between">
+          <div>
+            <span class="eyebrow mono">03 // SELECTED SYSTEMS &amp; CASE STUDIES</span>
+            <h2>Production-grade architectures &amp; public builds.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Retrieval</button>
+            <button type="button" class="filter-btn" data-filter="vertical">Vertical Systems</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Distributed &amp; Mobile</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Architectural Capabilities -->
+    <section id="capabilities" class="section border-top">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow mono">04 // ARCHITECTURAL CAPABILITIES</span>
+          <h2>What I design and ship across each layer.</h2>
+        </div>
+
+        <div class="cap-list">
+          <div class="cap-row">
+            <div class="cap-num mono">LAYER 04</div>
+            <div class="cap-title">Agentic AI, Retrieval &amp; Evaluation</div>
+            <div class="cap-detail">Multi-tenant RAG, structure-preserving PDF indexing (PageIndex), MCP servers, JSON-schema tool calling, DAG orchestration, and cost-capped tiered model routing.</div>
+          </div>
+          <div class="cap-row">
+            <div class="cap-num mono">LAYER 03</div>
+            <div class="cap-title">Distributed Backends &amp; Real-Time</div>
+            <div class="cap-detail">Python (FastAPI), TypeScript/Node.js (Express), Spring Boot, PostgreSQL, MongoDB, Qdrant/Pinecone, WebSockets, WebRTC signaling, RBAC, and event sourcing.</div>
+          </div>
+          <div class="cap-row">
+            <div class="cap-num mono">LAYER 02</div>
+            <div class="cap-title">Web, SaaS &amp; Mobile Clients</div>
+            <div class="cap-detail">React, Next.js, TypeScript, Tailwind, React Native (Expo), Flutter/Dart, native Android (Kotlin/Java), real-time dashboards, and deterministic UI state.</div>
+          </div>
+          <div class="cap-row">
+            <div class="cap-num mono">LAYER 01</div>
+            <div class="cap-title">Cloud Infra, Edge Vision &amp; Hardware</div>
+            <div class="cap-detail">Docker, Kubernetes (K3s GPU scheduling), GitOps CI/CD, OpenCV/InsightFace RTSP pipelines, industrial telemetry bridges, and embedded MCU/KiCad prototyping.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engagement Model -->
+    <section id="engage" class="section border-top">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow mono">05 // ENGAGEMENT MODEL</span>
+          <h2>Focused ways teams work with me.</h2>
+        </div>
+
+        <div class="engage-grid">
+          <article class="engage-card">
+            <span class="mono engage-idx">01</span>
+            <h3>Production AI &amp; RAG Systems</h3>
+            <p>Custom document intelligence, contract/policy review engines, internal knowledge assistants, and guardrailed tool-calling workflows built for real accuracy and cost control.</p>
+          </article>
+          <article class="engage-card">
+            <span class="mono engage-idx">02</span>
+            <h3>End-to-End Product Architecture</h3>
+            <p>Zero-to-one SaaS MVPs, real-time WebRTC/WebSocket dashboards, or cross-platform mobile products engineered cleanly from database schema to containerized deployment.</p>
+          </article>
+          <article class="engage-card">
+            <span class="mono engage-idx">03</span>
+            <h3>Technical Advisory &amp; Audits</h3>
+            <p>Unblocking stalled AI prototypes—fixing retrieval precision, enforcing multi-tenant isolation, cutting LLM latency/spend, and hardening architectures for scale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Contact -->
+    <section id="contact" class="section border-top">
+      <div class="container narrow">
+        <div class="cta-panel">
+          <div>
+            <span class="eyebrow mono">06 // DIRECT INQUIRY</span>
+            <h2>Have a complex AI workflow or product architecture to ship?</h2>
+            <p class="cta-sub">Share your core bottleneck, technical constraints, and timeline. I respond personally within 24 hours with a concrete architectural approach.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="mailto:kishorek1127@gmail.com?subject=Project%20Architecture%20Inquiry" class="btn btn-dark">kishorek1127@gmail.com</a>
+            <div class="quick-links mono">
+              <a href="https://github.com/kishore2797" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <span>/</span>
+              <a href="https://www.linkedin.com/in/kishore-k-a19072199/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <span>/</span>
+              <a href="https://www.freelancer.in/u/Kishore421" target="_blank" rel="noopener noreferrer">Freelancer ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner mono">
+      <span>© <span id="year"></span> KISHORE K · BENGALURU, INDIA</span>
+      <span>SYSTEMS &amp; AI ARCHITECTURE // BUILT WITHOUT BLOAT</span>
+    </div>
+  </footer>
+
+  <!-- Architectural Dossier Modal -->
+  <div id="project-modal" class="modal" hidden aria-modal="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close dossier">×</button>
+      <div class="modal-meta mono">
+        <span id="modal-category"></span>
+        <span>·</span>
+        <span id="modal-year"></span>
+      </div>
+      <h3 id="modal-title"></h3>
+      <p id="modal-outcome" class="modal-outcome"></p>
+
+      <div class="modal-block">
+        <h4 class="mono">Problem Statement</h4>
+        <p id="modal-problem"></p>
+      </div>
+
+      <div class="modal-block">
+        <h4 class="mono">Solution Overview</h4>
+        <p id="modal-solution"></p>
+      </div>
+
+      <div class="modal-block" id="modal-arch-wrap">
+        <h4 class="mono">Key Architectural Decisions</h4>
+        <ul id="modal-arch-list" class="arch-list"></ul>
+      </div>
+
+      <div id="modal-stack" class="tag-row"></div>
+
+      <div class="modal-actions">
+        <a id="modal-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-dark">Inspect Repository ↗</a>
+        <a href="#contact" class="btn btn-light" data-close-modal>Discuss Similar Build</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

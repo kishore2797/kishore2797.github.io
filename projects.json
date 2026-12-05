@@ -1,0 +1,154 @@
+[
+  {
+    "id": "legal-contract-reviewer",
+    "year": "2026",
+    "title": "Legal Contract Intelligence & Clause Risk Engine",
+    "category": "ai",
+    "categoryLabel": "AI & Retrieval",
+    "tagline": "Grounded contract analysis architecture that parses NDAs and vendor agreements against internal playbooks with severity-scored risk flags.",
+    "outcome": "Cuts manual contract review cycles by 10–20 hours while enforcing clause-level auditability",
+    "stack": ["TypeScript", "RAG", "Agentic Workflows", "Document AI", "Precedent Indexing"],
+    "problem": "General-purpose LLM chat uploads lose institutional review standards, miss subtle liability shifts across clauses, and cannot explain risk against a company's approved fallback language.",
+    "solution": "Architected a dual-index retrieval and agentic evaluation pipeline pairing internal template playbooks with public case-law precedents, outputting severity-classified findings (High / Medium / Low), compliant redline edits, and grounded Q&A.",
+    "architecture": [
+      "Clause-boundary segmentation preserving cross-references and defined terms prior to embedding",
+      "Dual retrieval layer joining internal fallback clauses with precedent holdings",
+      "Deterministic severity scoring schema + side-by-side redline diff generation"
+    ],
+    "repoUrl": "https://github.com/kishore2797/legal-contract-reviewer",
+    "demoLabel": "Inspect Repository"
+  },
+  {
+    "id": "production-grade-rag",
+    "year": "2026",
+    "title": "Multi-Tenant Production RAG Platform",
+    "category": "ai",
+    "categoryLabel": "AI & Retrieval",
+    "tagline": "Stateless, cloud-ready retrieval architecture featuring strict tenant vector isolation, pluggable DB adapters, and operational observability.",
+    "outcome": "Zero cross-tenant vector leakage with swappable Qdrant, Pinecone, and Weaviate backends",
+    "stack": ["Python", "FastAPI", "Qdrant", "Pinecone", "Weaviate", "React", "TypeScript"],
+    "problem": "Most RAG prototypes fail production security reviews because embeddings share unpartitioned collections, vector vendors are tightly coupled, and endpoints lack rate limits or health telemetry.",
+    "solution": "Engineered a multi-tenant FastAPI control plane enforcing tenant-scoped namespaces before similarity search, abstracting vector storage behind a unified adapter interface, and pairing it with a responsive TypeScript console.",
+    "architecture": [
+      "Auth & tenant-context enforcement injected prior to vector retrieval",
+      "Pluggable vector store abstraction (Qdrant, Pinecone, Weaviate) with zero business-logic rewrite",
+      "Stateless API workers, per-tenant rate limiting, and structured health/observability probes"
+    ],
+    "repoUrl": "https://github.com/kishore2797/production-grade-rag",
+    "demoLabel": "Inspect Repository"
+  },
+  {
+    "id": "page-index",
+    "year": "2026",
+    "title": "PageIndex — Structure-Preserving PDF Retrieval",
+    "category": "ai",
+    "categoryLabel": "AI & Retrieval",
+    "tagline": "Page-level hierarchical indexing engine built for dense technical manuals, compliance filings, and multi-page tables.",
+    "outcome": "Eliminates mid-table chunk splits and anchors every synthesis to exact page & section coordinates",
+    "stack": ["Python", "Document AI", "Hierarchical Indexing", "Structured Retrieval"],
+    "problem": "Naive fixed-token chunking (e.g., blind 500-token windows) slices tables in half, detaches footnotes from obligations, and degrades citation trust on 100+ page documents.",
+    "solution": "Designed a structure-first indexing pipeline that preserves page boundaries, section headings, and tabular layout metadata alongside embeddings—returning verifiable page citations rather than orphaned text fragments.",
+    "architecture": [
+      "Page-boundary and section-tree extraction prior to vectorization",
+      "Hybrid metadata + dense retrieval preserving surrounding section context",
+      "Deterministic citation mapping back to exact source page numbers"
+    ],
+    "repoUrl": "https://github.com/kishore2797/page_index",
+    "demoLabel": "Inspect Repository"
+  },
+  {
+    "id": "multi-agent-swarm",
+    "year": "2026",
+    "title": "Deterministic Multi-Agent Swarm, Tool Registry & DAG Engine",
+    "category": "ai",
+    "categoryLabel": "AI & Retrieval",
+    "tagline": "Composable agent orchestration primitives: JSON-schema tool registry, dependency-aware DAG execution, and event-sourced state replay.",
+    "outcome": "Prevents multi-step agent drift through strict schema validation and replayable execution logs",
+    "stack": ["JavaScript", "MCP", "JSON Schema", "DAG Orchestration", "Event Sourcing"],
+    "problem": "Single-prompt agent loops silently drift on complex workflows, invoke malformed tool arguments, and provide no audit trail when step 4 of 7 fails.",
+    "solution": "Decomposed agentic execution into focused software primitives: an explicit JSON-schema tool registry, a DAG scheduler for parallel & dependent tasks, and an append-only event sink for deterministic replay.",
+    "architecture": [
+      "Strict JSON-schema validation gate before any external tool invocation",
+      "DAG dependency graph enabling parallel branch execution and context passing",
+      "Append-only event log supporting state projection, inspection, and replay"
+    ],
+    "repoUrl": "https://github.com/kishore2797/multi-agent-swarm",
+    "demoLabel": "Inspect Repository"
+  },
+  {
+    "id": "vertical-ai-suite",
+    "year": "2026",
+    "title": "Vertical AI Operations Suite (Real Estate, Clinics & Service Ops)",
+    "category": "vertical",
+    "categoryLabel": "Vertical Systems",
+    "tagline": "Domain-specific conversational qualification, voice/WhatsApp routing, and automated intake systems built on a shared containerized core.",
+    "outcome": "Production-packaged vertical adapters deployed cleanly via Docker + Nginx",
+    "stack": ["React", "Node.js", "WhatsApp API", "Voice AI", "Docker", "Nginx"],
+    "problem": "Operating businesses reject generic blank-box chatbots; they need deterministic intake, calendar/CRM handoff, and domain-specific qualification around real business workflows.",
+    "solution": "Architected a modular automation core with swappable vertical adapters spanning real estate lead qualification, clinic scheduling, HVAC dispatch, and automated invoice/reporting pipelines.",
+    "architecture": [
+      "Shared webhook, rate-limit, and guardrailed conversation state machine",
+      "Pluggable channel adapters for web chat, WhatsApp messaging, and voice agents",
+      "Isolated Docker + Nginx service packaging for single-command client deployment"
+    ],
+    "repoUrl": "https://github.com/kishore2797/prebuilt_ai_agents",
+    "demoLabel": "View Agent Suite"
+  },
+  {
+    "id": "hr-ecom-agents",
+    "year": "2026",
+    "title": "Grounded Internal Policy Q&A & E-Commerce Intelligence",
+    "category": "vertical",
+    "categoryLabel": "Vertical Systems",
+    "tagline": "Zero-guess internal knowledge assistant with thresholded citations paired with an automated demand & pricing forecasting agent.",
+    "outcome": "High-trust internal answers + structured SKU opportunity scoring",
+    "stack": ["TypeScript", "Python", "RAG", "Predictive Modeling", "Pattern Analysis"],
+    "problem": "Internal ops teams abandon bots after one confident policy hallucination, while e-commerce operators waste days reconciling stale marketplace spreadsheets.",
+    "solution": "Built a thresholded policy assistant that explicitly declines ungrounded queries rather than fabricating rules, alongside an automated market intelligence pipeline scoring product demand and competitive gaps.",
+    "architecture": [
+      "Minimum similarity threshold + mandatory source snippet verification",
+      "Modular marketplace connector layer feeding deterministic scoring pipelines",
+      "Clean separation between statistical signal extraction and LLM synthesis"
+    ],
+    "repoUrl": "https://github.com/kishore2797/smart-hr-policy-assistant",
+    "demoLabel": "Inspect Repository"
+  },
+  {
+    "id": "realtime-fullstack-webrtc",
+    "year": "2023–2025",
+    "title": "Real-Time Distributed Systems, WebRTC & RBAC Platforms",
+    "category": "fullstack",
+    "categoryLabel": "Distributed & Mobile",
+    "tagline": "Low-latency P2P video, bidirectional WebSocket telemetry, fine-grained role permissions, and containerized cloud deployments.",
+    "outcome": "Sub-second real-time state synchronization across multi-role web and operational dashboards",
+    "stack": ["TypeScript", "React", "Next.js", "Node.js", "WebRTC", "WebSockets", "Docker"],
+    "problem": "Live operational and collaborative applications break under naive polling, poorly managed signaling handshakes, and coarse-grained authorization.",
+    "solution": "Designed and shipped production Node.js/Express/FastAPI backends paired with React/Next.js frontends—implementing WebRTC peer-to-peer signaling, resilient WebSocket streams, RBAC, and Dockerized CI/CD.",
+    "architecture": [
+      "Transport selection matrix: SSE for streaming inference, WebSockets for control, WebRTC for media",
+      "Server-enforced Role-Based Access Control across REST and live socket channels",
+      "PostgreSQL & MongoDB schema design tuned for concurrent state updates"
+    ],
+    "repoUrl": "https://github.com/kishore2797",
+    "demoLabel": "Explore GitHub"
+  },
+  {
+    "id": "mobile-edge-ai",
+    "year": "2021–2025",
+    "title": "Cross-Platform Mobile, Edge Computer Vision & Hardware Systems",
+    "category": "fullstack",
+    "categoryLabel": "Distributed & Mobile",
+    "tagline": "From production Kotlin/React Native/Flutter apps to on-edge computer vision pipelines, industrial protocol bridges, and custom PCB hardware.",
+    "outcome": "Unified end-to-end systems bridging physical hardware/streams with cloud intelligence",
+    "stack": ["React Native", "Flutter", "Kotlin", "Python", "OpenCV", "Edge AI", "IoT / MCU"],
+    "problem": "Real-world systems rarely stop at a web browser—latency, offline resilience, camera streams, and physical sensors require tight software-hardware convergence.",
+    "solution": "Led mobile architecture (React Native, Flutter, native Android/Kotlin) and expanded into edge inference pipelines, computer vision tracking, telemetry normalization, and embedded hardware prototyping.",
+    "architecture": [
+      "Edge-first inference and local buffering reducing cloud bandwidth and latency",
+      "Normalized digital-twin state models isolating UI from low-level hardware protocols",
+      "Resilient mobile token management, offline sync, and automated release workflows"
+    ],
+    "repoUrl": "https://github.com/kishore2797",
+    "demoLabel": "Explore GitHub"
+  }
+]
