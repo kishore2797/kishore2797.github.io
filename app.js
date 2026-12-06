@@ -93,6 +93,65 @@ async function loadProjects() {
   }
 }
 
+async function loadOssRepos() {
+  const container = document.getElementById("oss-rd-grid");
+  if (!container) return;
+  try {
+    const res = await fetch("./oss-repos.json", { cache: "no-store" });
+    const groups = await res.json();
+    renderOssRepos(container, groups);
+  } catch (err) {
+    container.innerHTML = `<div class="oss-group"><p>Unable to load oss-repos.json (${err.message})</p></div>`;
+  }
+}
+
+function renderOssRepos(container, groups) {
+  container.innerHTML = "";
+  for (const group of groups) {
+    const section = document.createElement("section");
+    section.className = "oss-group";
+
+    const header = document.createElement("div");
+    header.className = "oss-group-head";
+    const title = document.createElement("h3");
+    title.textContent = group.group;
+    const count = document.createElement("span");
+    count.className = "mono oss-group-count";
+    count.textContent = `${group.repos.length} REPOS`;
+    header.append(title, count);
+
+    const list = document.createElement("div");
+    list.className = "oss-repo-grid";
+
+    for (const repo of group.repos) {
+      const link = document.createElement("a");
+      link.className = "oss-repo-card";
+      link.href = repo.repoUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      const top = document.createElement("div");
+      top.className = "oss-repo-top";
+      const name = document.createElement("span");
+      name.className = "mono oss-repo-name";
+      name.textContent = repo.name;
+      const arrow = document.createElement("span");
+      arrow.className = "mono oss-repo-arrow";
+      arrow.textContent = "GitHub ↗";
+      top.append(name, arrow);
+
+      const desc = document.createElement("p");
+      desc.textContent = repo.description;
+
+      link.append(top, desc);
+      list.appendChild(link);
+    }
+
+    section.append(header, list);
+    container.appendChild(section);
+  }
+}
+
 function attachCardTilt(card) {
   const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reducedMotion) return;
@@ -245,3 +304,4 @@ if (copyBtn) {
 document.getElementById("year").textContent = new Date().getFullYear();
 boot3DStage();
 loadProjects();
+loadOssRepos();

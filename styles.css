@@ -386,6 +386,89 @@ h2 {
 }
 .card-cta { font-size: 0.82rem; font-weight: 600; color: var(--ink); }
 
+/* Open-Source R&D */
+.oss-contrib-line {
+  margin: 12px 0 0;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+.oss-contrib-line a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.oss-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+.oss-group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.oss-group-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+.oss-group-count {
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+.oss-repo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.oss-repo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px 17px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+.oss-repo-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 8px 20px rgba(15, 17, 21, 0.05);
+  transform: translateY(-1px);
+}
+.oss-repo-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.oss-repo-name {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.oss-repo-arrow {
+  font-size: 0.72rem;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.oss-repo-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+
 /* Capabilities */
 .cap-list { border-top: 1px solid var(--border); }
 .cap-row {
@@ -473,7 +556,7 @@ h2 {
 .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 
 @media (max-width: 920px) {
-  .hero-grid, .prose-two, .projects-grid, .engage-grid, .metrics-strip {
+  .hero-grid, .prose-two, .projects-grid, .oss-repo-grid, .engage-grid, .metrics-strip {
     grid-template-columns: 1fr;
   }
   .canvas-shell { height: 330px; }

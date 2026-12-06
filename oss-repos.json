@@ -1,0 +1,127 @@
+[
+  {
+    "group": "RAG & Retrieval",
+    "repos": [
+      {
+        "name": "production-grade-rag",
+        "description": "Multi-tenant FastAPI RAG service with namespace-isolated vector adapters and sliding-window rate limiting.",
+        "repoUrl": "https://github.com/kishore2797/production-grade-rag"
+      },
+      {
+        "name": "page_index",
+        "description": "Structure-preserving PDF/Markdown indexer keeping page boundaries, heading trees, and tables intact.",
+        "repoUrl": "https://github.com/kishore2797/page_index"
+      },
+      {
+        "name": "rag-precision-bench",
+        "description": "Zero-dependency benchmark comparing fixed-window chunking vs. page-preserving TF-IDF and BM25 hybrid retrieval.",
+        "repoUrl": "https://github.com/kishore2797/rag-precision-bench"
+      },
+      {
+        "name": "rag-citation-verifier",
+        "description": "Post-generation grounding checker scoring claim support, numeric/entity fidelity, and citation mismatches.",
+        "repoUrl": "https://github.com/kishore2797/rag-citation-verifier"
+      }
+    ]
+  },
+  {
+    "group": "Agents & MCP",
+    "repos": [
+      {
+        "name": "mcp-sqlite-pageindex",
+        "description": "Zero-dependency Node 24 MCP stdio JSON-RPC server exposing SQLite FTS5 page-level indexing and search.",
+        "repoUrl": "https://github.com/kishore2797/mcp-sqlite-pageindex"
+      },
+      {
+        "name": "mcp-oauth-gateway",
+        "description": "OAuth 2.1 PKCE S256 and HMAC-SHA256 JWT bearer gateway with per-tool scope enforcement and audit logging.",
+        "repoUrl": "https://github.com/kishore2797/mcp-oauth-gateway"
+      },
+      {
+        "name": "json-schema-tool-router",
+        "description": "Strict JSON Schema validator with repair hints, timeouts, circuit breaker, and audit trace for LLM tool calls.",
+        "repoUrl": "https://github.com/kishore2797/json-schema-tool-router"
+      },
+      {
+        "name": "multi-agent-swarm",
+        "description": "Orchestrated multi-agent planner, coder, and researcher swarm with DAG cycle checks and isolated session memory.",
+        "repoUrl": "https://github.com/kishore2797/multi-agent-swarm"
+      },
+      {
+        "name": "agent-eval-harness",
+        "description": "Zero-dependency Python regression harness asserting JSON Schema validity, citations, latency budgets, and USD spend.",
+        "repoUrl": "https://github.com/kishore2797/agent-eval-harness"
+      }
+    ]
+  },
+  {
+    "group": "LLM Ops & Safety",
+    "repos": [
+      {
+        "name": "prompt-injection-shield",
+        "description": "Multi-vector detector for instruction overrides, role spoofing, exfil URLs, invisible Unicode, and encoded payloads.",
+        "repoUrl": "https://github.com/kishore2797/prompt-injection-shield"
+      },
+      {
+        "name": "llm-cost-guard",
+        "description": "Tiered LLM router with SQLite monthly spend caps, streaming token metering, CSV/JSON export, and secret redaction.",
+        "repoUrl": "https://github.com/kishore2797/llm-cost-guard"
+      },
+      {
+        "name": "semantic-cache-kv",
+        "description": "Tenant-isolated L1 exact + L2 cosine semantic prompt cache with FNV-1a offline embeddings, LRU, and TTL.",
+        "repoUrl": "https://github.com/kishore2797/semantic-cache-kv"
+      },
+      {
+        "name": "event-dag-runner",
+        "description": "Deterministic Node 24 DAG workflow scheduler with parallel dependency waves, retries, and event-sourced replay.",
+        "repoUrl": "https://github.com/kishore2797/event-dag-runner"
+      }
+    ]
+  },
+  {
+    "group": "Real-time & Edge",
+    "repos": [
+      {
+        "name": "webrtc-signaling-mesh",
+        "description": "Zero-dependency Node 24 RFC 6455 WebSocket + WebRTC room signaling server with RBAC tokens and heartbeats.",
+        "repoUrl": "https://github.com/kishore2797/webrtc-signaling-mesh"
+      },
+      {
+        "name": "voice-turn-engine",
+        "description": "PCM16 adaptive VAD, hangover end-of-turn detector, barge-in interruption, jitter buffer, and turn latency telemetry.",
+        "repoUrl": "https://github.com/kishore2797/voice-turn-engine"
+      },
+      {
+        "name": "edge-anomaly-engine",
+        "description": "O(1)-memory Welford/EWMA/MAD streaming telemetry anomaly detector with hysteresis state machine recovery.",
+        "repoUrl": "https://github.com/kishore2797/edge-anomaly-engine"
+      }
+    ]
+  },
+  {
+    "group": "Space",
+    "repos": [
+      {
+        "name": "orbital-tle-propagator",
+        "description": "Zero-dependency Python NORAD TLE parser, Newton-Raphson Kepler/J2 orbit propagator, and visibility pass predictor.",
+        "repoUrl": "https://github.com/kishore2797/orbital-tle-propagator"
+      },
+      {
+        "name": "conjunction-screener",
+        "description": "Two-body Keplerian orbital conjunction screener with apogee/perigee filter and golden-section TCA search.",
+        "repoUrl": "https://github.com/kishore2797/conjunction-screener"
+      },
+      {
+        "name": "nasa-gpt",
+        "description": "Multi-field BM25 retrieval and grounded citation synthesis engine over technical aerospace literature.",
+        "repoUrl": "https://github.com/kishore2797/nasa-gpt"
+      },
+      {
+        "name": "nasa-autonav",
+        "description": "Deterministic rover pathfinding simulator using octile A*, steep-slope hazard avoidance, and live telemetry.",
+        "repoUrl": "https://github.com/kishore2797/nasa-autonav"
+      }
+    ]
+  }
+]
