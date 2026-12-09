@@ -21,6 +21,16 @@
         "name": "rag-citation-verifier",
         "description": "Post-generation grounding checker scoring claim support, numeric/entity fidelity, and citation mismatches.",
         "repoUrl": "https://github.com/kishore2797/rag-citation-verifier"
+      },
+      {
+        "name": "rag-rrf-reranker",
+        "description": "Hybrid retrieval fusion and reranking engine combining Reciprocal Rank Fusion (RRF), z-score fusion, and MMR diversity.",
+        "repoUrl": "https://github.com/kishore2797/rag-rrf-reranker"
+      },
+      {
+        "name": "rag-chunk-drift-monitor",
+        "description": "Corpus and retrieval drift monitor with SHA-256 doc diffing, stale-citation detection, PSI, and JS divergence.",
+        "repoUrl": "https://github.com/kishore2797/rag-chunk-drift-monitor"
       }
     ]
   },
@@ -38,6 +48,11 @@
         "repoUrl": "https://github.com/kishore2797/mcp-oauth-gateway"
       },
       {
+        "name": "mcp-rate-limit-proxy",
+        "description": "HTTP JSON-RPC proxy for MCP endpoints with token-bucket rate limits, concurrency semaphore, breaker, and Prometheus metrics.",
+        "repoUrl": "https://github.com/kishore2797/mcp-rate-limit-proxy"
+      },
+      {
         "name": "json-schema-tool-router",
         "description": "Strict JSON Schema validator with repair hints, timeouts, circuit breaker, and audit trace for LLM tool calls.",
         "repoUrl": "https://github.com/kishore2797/json-schema-tool-router"
@@ -51,6 +66,16 @@
         "name": "agent-eval-harness",
         "description": "Zero-dependency Python regression harness asserting JSON Schema validity, citations, latency budgets, and USD spend.",
         "repoUrl": "https://github.com/kishore2797/agent-eval-harness"
+      },
+      {
+        "name": "agent-memory-graph",
+        "description": "SQLite episodic and entity-relation graph memory store with temporal decay, multi-hop BFS recall, and consolidation.",
+        "repoUrl": "https://github.com/kishore2797/agent-memory-graph"
+      },
+      {
+        "name": "llm-structured-repair",
+        "description": "Deterministic malformed-LLM-JSON recovery engine repairing fences, quotes, unquoted keys, Python literals, and truncations.",
+        "repoUrl": "https://github.com/kishore2797/llm-structured-repair"
       }
     ]
   },
@@ -73,9 +98,29 @@
         "repoUrl": "https://github.com/kishore2797/semantic-cache-kv"
       },
       {
+        "name": "streaming-sse-parser",
+        "description": "Spec-compliant incremental SSE parser with split UTF-8 support and OpenAI/Anthropic LLM stream delta assembly.",
+        "repoUrl": "https://github.com/kishore2797/streaming-sse-parser"
+      },
+      {
         "name": "event-dag-runner",
         "description": "Deterministic Node 24 DAG workflow scheduler with parallel dependency waves, retries, and event-sourced replay.",
         "repoUrl": "https://github.com/kishore2797/event-dag-runner"
+      },
+      {
+        "name": "tabular-schema-harmonizer",
+        "description": "Zero-dependency CSV/dict schema profiler, token-similarity mapper, unit/date normalizer, and SHA-256 deduplicator.",
+        "repoUrl": "https://github.com/kishore2797/tabular-schema-harmonizer"
+      },
+      {
+        "name": "llm-eval-dataset-forge",
+        "description": "Reproducible golden eval dataset splitter with n-gram leakage detection, rubrics, pass@k, and bootstrap 95% CI diffs.",
+        "repoUrl": "https://github.com/kishore2797/llm-eval-dataset-forge"
+      },
+      {
+        "name": "otel-llm-trace-collector",
+        "description": "OTLP-style GenAI trace and span collector with per-model/tenant p50/p95 latency, token, and USD cost telemetry.",
+        "repoUrl": "https://github.com/kishore2797/otel-llm-trace-collector"
       }
     ]
   },
@@ -111,6 +156,16 @@
         "name": "conjunction-screener",
         "description": "Two-body Keplerian orbital conjunction screener with apogee/perigee filter and golden-section TCA search.",
         "repoUrl": "https://github.com/kishore2797/conjunction-screener"
+      },
+      {
+        "name": "satellite-link-budget",
+        "description": "RF satellite link-budget calculator and pass-window Eb/N0 margin simulator across S, X, and Ka bands.",
+        "repoUrl": "https://github.com/kishore2797/satellite-link-budget"
+      },
+      {
+        "name": "attitude-ekf-sim",
+        "description": "Spacecraft quaternion kinematics and 6-state Multiplicative Extended Kalman Filter (MEKF) attitude/bias estimator.",
+        "repoUrl": "https://github.com/kishore2797/attitude-ekf-sim"
       },
       {
         "name": "nasa-gpt",
