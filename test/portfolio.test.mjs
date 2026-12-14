@@ -20,6 +20,7 @@ const REQUIRED_REPOS = [
   "rag-citation-verifier",
   "rag-rrf-reranker",
   "rag-chunk-drift-monitor",
+  "vector-hnsw-lite",
   "mcp-sqlite-pageindex",
   "mcp-oauth-gateway",
   "mcp-rate-limit-proxy",
@@ -28,6 +29,7 @@ const REQUIRED_REPOS = [
   "agent-eval-harness",
   "agent-memory-graph",
   "llm-structured-repair",
+  "sql-agent-sandbox",
   "prompt-injection-shield",
   "llm-cost-guard",
   "semantic-cache-kv",
@@ -36,9 +38,12 @@ const REQUIRED_REPOS = [
   "tabular-schema-harmonizer",
   "llm-eval-dataset-forge",
   "otel-llm-trace-collector",
+  "llm-batch-scheduler",
   "webrtc-signaling-mesh",
   "voice-turn-engine",
   "edge-anomaly-engine",
+  "iiot-telemetry-gateway",
+  "robotics-ekf-slam",
   "orbital-tle-propagator",
   "conjunction-screener",
   "satellite-link-budget",
@@ -55,7 +60,7 @@ const BLOCKED_TERMS = [
   "ZGhhc2hncmVlbg==",
 ].map((b64) => Buffer.from(b64, "base64").toString("utf8"));
 
-test("oss-repos.json lists all 31 Open-Source R&D projects with valid descriptions and GitHub URLs", () => {
+test("oss-repos.json lists all 36 Open-Source R&D projects with valid descriptions and GitHub URLs", () => {
   const groups = JSON.parse(fs.readFileSync(path.join(ROOT, "oss-repos.json"), "utf8"));
   assert.deepEqual(
     groups.map((g) => g.group),

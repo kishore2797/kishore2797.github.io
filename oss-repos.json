@@ -31,6 +31,11 @@
         "name": "rag-chunk-drift-monitor",
         "description": "Corpus and retrieval drift monitor with SHA-256 doc diffing, stale-citation detection, PSI, and JS divergence.",
         "repoUrl": "https://github.com/kishore2797/rag-chunk-drift-monitor"
+      },
+      {
+        "name": "vector-hnsw-lite",
+        "description": "Zero-dependency pure-Python HNSW approximate nearest-neighbor vector index with metadata pre-filtering and Recall@K benchmark.",
+        "repoUrl": "https://github.com/kishore2797/vector-hnsw-lite"
       }
     ]
   },
@@ -76,6 +81,11 @@
         "name": "llm-structured-repair",
         "description": "Deterministic malformed-LLM-JSON recovery engine repairing fences, quotes, unquoted keys, Python literals, and truncations.",
         "repoUrl": "https://github.com/kishore2797/llm-structured-repair"
+      },
+      {
+        "name": "sql-agent-sandbox",
+        "description": "Read-only SQLite/SQL agent safety sandbox with AST allowlist, table/column RBAC, PII redaction, and EXPLAIN cost guard.",
+        "repoUrl": "https://github.com/kishore2797/sql-agent-sandbox"
       }
     ]
   },
@@ -121,6 +131,11 @@
         "name": "otel-llm-trace-collector",
         "description": "OTLP-style GenAI trace and span collector with per-model/tenant p50/p95 latency, token, and USD cost telemetry.",
         "repoUrl": "https://github.com/kishore2797/otel-llm-trace-collector"
+      },
+      {
+        "name": "llm-batch-scheduler",
+        "description": "Token-aware Node 24 async LLM batch queue with priority lanes, RPM/TPM sliding-window pacing, 429 retries, and DLQ.",
+        "repoUrl": "https://github.com/kishore2797/llm-batch-scheduler"
       }
     ]
   },
@@ -141,6 +156,16 @@
         "name": "edge-anomaly-engine",
         "description": "O(1)-memory Welford/EWMA/MAD streaming telemetry anomaly detector with hysteresis state machine recovery.",
         "repoUrl": "https://github.com/kishore2797/edge-anomaly-engine"
+      },
+      {
+        "name": "iiot-telemetry-gateway",
+        "description": "Multi-protocol IIoT & MES telemetry gateway (Modbus, OPC-UA, MQTT) with SQLite deadband compression, hysteresis alarms, and OEE.",
+        "repoUrl": "https://github.com/kishore2797/iiot-telemetry-gateway"
+      },
+      {
+        "name": "robotics-ekf-slam",
+        "description": "Zero-dependency Python 2D EKF-SLAM and differential-drive landmark navigation simulator with Mahalanobis data association.",
+        "repoUrl": "https://github.com/kishore2797/robotics-ekf-slam"
       }
     ]
   },
