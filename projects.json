@@ -1,5 +1,43 @@
 [
   {
+    "id": "dubai-proptech-whatsapp-agent",
+    "year": "2026",
+    "title": "Dubai PropTech WhatsApp AI & n8n Lead Qualifier",
+    "category": "ai",
+    "categoryLabel": "AI & Retrieval",
+    "tagline": "Bilingual (EN/AR) WhatsApp investor qualification agent with AED ROI, 4% DLD, Golden Visa eligibility, and HMAC-signed n8n CRM webhooks.",
+    "outcome": "Scores Dubai real estate leads (HOT/WARM/COLD) and routes pre-qualified AED 2M+ Golden Visa buyers in <1s",
+    "stack": ["Python", "WhatsApp Cloud API", "n8n", "Bilingual EN/AR", "HMAC-SHA256"],
+    "problem": "Dubai real estate teams receive high volumes of English and Arabic WhatsApp inquiries daily, losing cash buyers to slow manual qualification and unstandardized CRM entry.",
+    "solution": "Built a bilingual EN/AR qualification engine that parses Dubai communities, AED budgets, off-plan payment milestones, and Golden Visa eligibility, outputting a bilingual WhatsApp reply and HMAC-signed n8n webhook payload.",
+    "architecture": [
+      "Bilingual English & Arabic intent, community, AED budget, and timeline extraction",
+      "Dubai domain calculator for 4% DLD fee, net rental yield, and 10-Year Golden Visa threshold",
+      "Deterministic 0–100 lead scoring + HMAC-SHA256 signed JSON webhook for n8n/HubSpot"
+    ],
+    "repoUrl": "https://kishore2797.github.io/dubai-proptech-whatsapp-agent/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
+    "id": "tap-payments-supabase-escrow",
+    "year": "2026",
+    "title": "Tap Payments + Supabase Escrow & RLS Console",
+    "category": "ai",
+    "categoryLabel": "FinTech & Security",
+    "tagline": "UAE marketplace Stripe Connect -> Tap Payments migration reference with integer-fils splits, HMAC webhooks, idempotency, and strict Postgres RLS.",
+    "outcome": "Zero rounding drift and zero unauthorized wallet/ledger mutations across Supabase client JWTs",
+    "stack": ["TypeScript", "Supabase", "Postgres RLS", "Tap Payments", "Edge Functions"],
+    "problem": "UAE marketplaces built on Flutter + Supabase cannot use Stripe Connect locally and risk double-crediting or data leaks if Tap webhooks and Postgres RLS are misconfigured.",
+    "solution": "Engineered an integer-fils AED split-payout calculator, constant-time Tap hashstring HMAC-SHA256 verifier, idempotent event guard, and strict Supabase RLS migrations.",
+    "architecture": [
+      "Integer-fils AED split-payout math and guarded escrow state machine",
+      "Constant-time Tap hashstring HMAC-SHA256 verification + duplicate event suppression",
+      "Strict Supabase RLS locking financial writes exclusively to service_role Edge Functions"
+    ],
+    "repoUrl": "https://kishore2797.github.io/tap-payments-supabase-escrow/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
     "id": "legal-contract-reviewer",
     "year": "2026",
     "title": "Legal Contract Intelligence & Clause Risk Engine",
