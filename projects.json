@@ -1,5 +1,43 @@
 [
   {
+    "id": "uae-peppol-einvoice-validator",
+    "year": "2026",
+    "title": "UAE Peppol (PINT-AE) e-Invoice & 5% VAT Validator",
+    "category": "ai",
+    "categoryLabel": "FinTech & Compliance",
+    "tagline": "Validates 15-digit UAE TRNs, 5% FTA VAT line-item math, and PINT-AE / Peppol UBL 2.1 e-Invoicing compliance.",
+    "outcome": "Catches TRN, VAT rounding, and B2B invoice schema mismatches before FTA/ERP submission",
+    "stack": ["Python", "UAE 5% VAT", "Peppol PINT-AE", "UBL 2.1", "ERP Reconciliation"],
+    "problem": "UAE businesses migrating to PINT-AE e-Invoicing and Corporate Tax audits lose hours reconciling manual supplier PDFs, invalid TRNs, and 5% VAT mismatches.",
+    "solution": "Built a zero-dependency validator and live interactive console checking 15-digit UAE TRNs, line-level 5%/0% VAT math, and PINT-AE compliance rules.",
+    "architecture": [
+      "15-digit UAE TRN (100XXXXXXXXXXXX) and AED currency validation",
+      "Line-item and grand-total 5% / 0% VAT reconciliation within 0.02 AED tolerance",
+      "PINT-AE UBL 2.1 compliance report + ERP-ready JSON export"
+    ],
+    "repoUrl": "https://kishore2797.github.io/uae-peppol-einvoice-validator/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
+    "id": "uae-document-kyc-extractor",
+    "year": "2026",
+    "title": "UAE Document KYC & Ejari / Cheque Extractor",
+    "category": "ai",
+    "categoryLabel": "Document AI & KYC",
+    "tagline": "Extracts and reconciles Emirates IDs (784-YYYY-NNNNNNN-C), Dubai Ejari tenancy contracts, and PDC cheque schedules.",
+    "outcome": "Eliminates manual KYC & cheque-sum errors across Dubai PropTech and FinTech onboarding",
+    "stack": ["Python", "Document AI", "Emirates ID", "Ejari", "KYC Reconciliation"],
+    "problem": "Dubai PropTech and mortgage teams manually cross-check Emirates IDs, Ejari contracts, and post-dated cheques, causing onboarding delays and reconciliation errors.",
+    "solution": "Engineered a deterministic UAE KYC extractor and live browser console that validates Emirates ID format/expiry, parses Ejari fields, and reconciles PDC cheque totals.",
+    "architecture": [
+      "Emirates ID (784-YYYY-NNNNNNN-C) format and expiry verification",
+      "Ejari contract extraction (registration number, landlord, tenant, annual rent)",
+      "Automated PDC cheque schedule reconciliation flagging sum or KYC mismatches"
+    ],
+    "repoUrl": "https://kishore2797.github.io/uae-document-kyc-extractor/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
     "id": "dubai-proptech-whatsapp-agent",
     "year": "2026",
     "title": "Dubai PropTech WhatsApp AI & n8n Lead Qualifier",
