@@ -1,5 +1,24 @@
 [
   {
+    "id": "multi-agent-mcp-workspace",
+    "year": "2026",
+    "title": "Unified Multi-Agent & Scoped MCP Workspace",
+    "category": "ai",
+    "categoryLabel": "AI Agents & Orchestration",
+    "tagline": "Multi-model AI Operating System (Claude, GPT, Gemini, Codex) over scoped MCP servers with Human-in-the-Loop approval gates and HMAC audit logs.",
+    "outcome": "Prevents unauthorized cross-agent tool calls and enforces human sign-off on high-risk actions",
+    "stack": ["TypeScript", "MCP", "Multi-Agent OS", "RBAC", "HMAC Audit"],
+    "problem": "Connecting multiple AI assistants to legal docs, email, and bank ledgers without scoped MCP boundaries or human approval gates creates severe security and compliance risks.",
+    "solution": "Built a unified multi-agent orchestration workspace with per-agent MCP server scopes, Human-in-the-Loop approval queues for irreversible actions, and signed audit logs.",
+    "architecture": [
+      "Per-agent scoped MCP gateway blocking unauthorized cross-agent tool calls",
+      "HITL approval gate pausing high-risk email sends, filings, and bank payouts",
+      "Immutable HMAC-SHA256 signed audit log across all agent handoffs"
+    ],
+    "repoUrl": "https://kishore2797.github.io/multi-agent-mcp-workspace/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
     "id": "hotel-guest-ops-ai-agent",
     "year": "2026",
     "title": "StayFlow AI — Multi-Property Hotel Guest & Housekeeping Agent",
