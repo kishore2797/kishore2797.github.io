@@ -1,5 +1,24 @@
 [
   {
+    "id": "hotel-guest-ops-ai-agent",
+    "year": "2026",
+    "title": "StayFlow AI — Multi-Property Hotel Guest & Housekeeping Agent",
+    "category": "ai",
+    "categoryLabel": "AI Agents & Hospitality",
+    "tagline": "Property-isolated guest concierge (WhatsApp / Airbnb / Booking.com), automated housekeeping turnaround state machine, and escalation guardrails.",
+    "outcome": "Eliminates cross-property credential bleed and automates turnaround cleaning dispatch across 50+ properties",
+    "stack": ["TypeScript", "AI Agents", "PMS Webhooks", "HMAC-SHA256", "State Machine"],
+    "problem": "Multi-property hospitality operators lose bookings and miss cleaning turnarounds across fragmented WhatsApp, Airbnb, and Booking.com inboxes while generic chatbots leak wrong door codes.",
+    "solution": "Built a property-scoped AI concierge and live operations console with strict property_id isolation, same-day turnaround rules, typed service tickets, and signed PMS/cleaner webhooks.",
+    "architecture": [
+      "Strict per-property context capsule isolating Wi-Fi, door codes, and turnaround windows",
+      "Room turnaround state machine (OCCUPIED -> CLEANING_ASSIGNED -> INSPECTED -> READY)",
+      "Confidence-gated human escalation for lockouts/refunds + HMAC-SHA256 signed PMS webhooks"
+    ],
+    "repoUrl": "https://kishore2797.github.io/hotel-guest-ops-ai-agent/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
     "id": "uae-peppol-einvoice-validator",
     "year": "2026",
     "title": "UAE Peppol (PINT-AE) e-Invoice & 5% VAT Validator",
