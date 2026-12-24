@@ -1,5 +1,24 @@
 [
   {
+    "id": "multi-warehouse-inventory-ledger",
+    "year": "2026",
+    "title": "PolyStock Live — Multi-Warehouse Real-Time Inventory Ledger",
+    "category": "ai",
+    "categoryLabel": "ERP & Real-Time Ledger",
+    "tagline": "5-bucket multi-warehouse inventory engine (MT to 3 decimals + bags), strict RBAC, atomic reservations, lost-demand capture, and WhatsApp spec cards.",
+    "outcome": "Prevents concurrent double-selling across 16+ GSTIN hubs with append-only auditability",
+    "stack": ["TypeScript", "PostgreSQL", "Atomic Ledger", "RBAC", "WhatsApp API"],
+    "problem": "Multi-state commodity traders lose deals and risk overselling when inventory sits in spreadsheets instead of real-time reserved/in-transit/available buckets.",
+    "solution": "Built a light-theme real-time 5-bucket inventory console with 3-decimal MT + bag conversion, atomic reservation rules, RBAC cost-hiding, and 1-tap WhatsApp spec cards.",
+    "architecture": [
+      "Append-only stock_ledger_log with atomic serializable reservation locks",
+      "Role-based visibility hiding landed costs/margins from field sales",
+      "Auto-approve <=10 MT / 48h reservations + <30s lost-demand capture"
+    ],
+    "repoUrl": "https://kishore2797.github.io/multi-warehouse-inventory-ledger/",
+    "demoLabel": "Launch Live Demo"
+  },
+  {
     "id": "multi-agent-mcp-workspace",
     "year": "2026",
     "title": "Unified Multi-Agent & Scoped MCP Workspace",
